@@ -1,4 +1,7 @@
-Welcome to the PC_Marine_Autopilot wiki!
+Welcome to the PC_Marine_Autopilot wiki!    
+
+The C# version of the PC_AutoPilot is going on hold... Please refer to the
+Node.js Javascript version.
 
 The goal of this project will be to create a PC based Marine Autopilot. I have developed an auto pilot based on an Automation Direct Click PLC and it worked in certain conditions but was based on a PID routine which is fine for heavy sailboats and most power boats, but doesn’t work well for lighter, more high performance sailboats with fin keels.
 
